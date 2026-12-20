@@ -1,0 +1,1 @@
+if it wont run properly it is because i accidently made a .venv for it you could try using .\.venv\Scripts\pytest -v IF it doesnt work but it should run fine as i have tested it myself multiple times and verified if does work
